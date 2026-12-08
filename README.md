@@ -18,6 +18,10 @@ Pendant ──BLE──▶ pendant-cli (download recordings, free them on the de
 - **Daily Markdown files** with one section per recording. Easy to feed into Obsidian, a wiki, or an LLM.
 - **A small local UI** with transcripts by day, audio playback, search, battery and last-sync status, and a **Sync now** button. Python standard library only.
 
+![The local UI: transcripts by day, audio playback, search with highlighting, battery and last-sync status](docs/ui-demo.gif)
+
+*The local UI, shown with made-up sample transcripts.*
+
 The write-up of how this came together, including what didn't work (Omi, live streaming): **[Giving my Limitless Pendant a second life](https://blog.aldrinjenson.com/posts/limitless-pendant-second-life/)**.
 
 ## How it works
